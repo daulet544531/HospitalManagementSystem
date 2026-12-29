@@ -1,29 +1,28 @@
-
 # HospitalManagementSystem
 
-## Тесты
-| Входные данные | Ожидаемый результат | Фактический результат |
+## Tests
+| Input | Expected result | Actual result |
 |---|---|---|
-| Создать пациента и врача | разные ID | ID 1 и ID 4|
-| Неверные имя, возраст, зарплата | значения по умолчанию или прежние | Name: Unknown, Age: 0, Salary: 0.0|
-| Долг 5000, начислить 2000 | 7000 | Success, баланс 7000.0 |
-| Оплатить 3000 из 7000 | 4000 | Success, баланс 4000.0 |
-| Оплатить 5000 из 4000 | отказ, 4000 | Отказ, баланс 4000.0|
-| Сумма 0, -100, Infinity | отказ, баланс прежний | Отказ, баланс 4000.0|
-| Изменить специализацию | видна в записи | Success, в записи: Терапевт|
-| Пункты 3 и 4 | связанные объекты и детали | Выведены 2 отделения и 3 записи|
-| ID 999 или abc в меню | ошибка, меню продолжается | Сообщение об ошибке, меню продолжается|
-| Пункт 0 | программа завершается | Goodbye!, программа завершилась|
+| Create a patient and a doctor | Different IDs | ID 1 and ID 4 |
+| Invalid name, age, salary | Default or previous values | Name: Unknown, Age: 0, Salary: 0.0 |
+| Balance 5000, charge 2000 | 7000 | Success, balance 7000.0 |
+| Pay 3000 out of 7000 | 4000 | Success, balance 4000.0 |
+| Pay 5000 out of 4000 | Rejected, 4000 | Rejected, balance 4000.0 |
+| Amount 0, -100, Infinity | Rejected, balance unchanged | Rejected, balance 4000.0 |
+| Update specialization | Shown in the appointment | Success, the appointment shows: Терапевт |
+| Menu options 3 and 4 | Related objects and details | 2 departments and 3 appointments displayed |
+| ID 999 or abc in the menu | Error, menu continues | Error message shown, menu continues |
+| Menu option 0 | Program exits | Goodbye!, program finished |
 
-## О проекте
-Консольная программа для управления больницей: пациенты, врачи, отделения и записи на приём. Можно искать человека по ID, начислять и оплачивать счёт, менять специализацию врача.
+## About the project
+A console application for hospital management: patients, doctors, departments and appointments. You can search for a person by ID, add charges, pay bills and update a doctor's specialization.
 
-## Запуск
-1. Открыть проект в IntelliJ IDEA.
-2. Открыть src/Main.java и нажать зелёный треугольник.
-3. Вводить номер пункта меню и нажимать Enter.
+## How to run
+1. Open the project in IntelliJ IDEA.
+2. Open src/Main.java and click the green triangle.
+3. Type a menu number and press Enter.
 
-## Суперклассы
-Person — прямой суперкласс Patient и Doctor.
-Object — их косвенный суперкласс.
-Метод toString() класса Object переопределён.
+## Superclasses
+Person is the direct superclass of Patient and Doctor.
+Object is their indirect superclass.
+The toString() method of the Object class is overridden.

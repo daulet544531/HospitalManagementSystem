@@ -11,16 +11,16 @@ public class Main {
             p3.setDiagnosis("Давление");
             p3.addCharge(150000);
 
-            Doctor d1 = new Doctor("Ерлан", 50, "Кардиолог", 500000);
+            Doctor d1 = new Doctor("Yerlan", 50, "Cardiologist", 500000);
             Doctor d2 = new Doctor();
-            d2.setName("Динара");
+            d2.setName("Dinara");
             d2.setAge(38);
-            d2.setSpecialization("Невролог");
+            d2.setSpecialization("Neurologist");
             d2.setSalary(450000);
-            Doctor d3 = new Doctor("Дәулет", 28, "Стоматолог", 300000);
+            Doctor d3 = new Doctor("Daulet", 28, "Dentist", 300000);
 
             Department dep1 = new Department("Cardiology", new Doctor[]{d1, d2});
-            Department dep2 = new Department("Stomatology", new Doctor[]{d3});
+            Department dep2 = new Department("Dentistry", new Doctor[]{d3});
 
             Person[] people = {p1, p2, p3, d1, d2, d3};
 
